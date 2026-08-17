@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  background-color: #0D0710;
+}
+
+.font-serif-accent {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+/* Hero photo left/right edge fade — DESKTOP ONLY. On mobile the hero
+   layout stacks vertically (no side text next to the photo), so this
+   fade isn't needed there — applying it on mobile was cropping/fading
+   too much of Sheena's figure on narrow screens, making the photo read
+   as "half" instead of the full centered photo. No mask at all below
+   the md breakpoint; the fade only kicks in at md and up. */
+@media (min-width: 768px) {
+  .hero-photo-edge-fade {
+    mask-image: linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 22%, black 78%, transparent 100%);
+  }
+}
+
+@keyframes driftA {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(6%, -4%) scale(1.08); }
+}
+@keyframes driftB {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-5%, 5%) scale(1.05); }
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.9; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
