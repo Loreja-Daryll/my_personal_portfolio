@@ -2,7 +2,6 @@ import { useEffect, useRef, useState, type Dispatch, type SetStateAction } from 
 import { motion } from 'framer-motion';
 import { Play, Pause } from 'lucide-react';
 import iphoneFrame from '../assets/images/iphone-frame.png';
-import SectionTopHighlight from './SectionTopHighlight';
 
 // UPDATED PLAYBACK BEHAVIOR (per Sheena):
 // - Videos now have SOUND (no longer muted).
@@ -35,6 +34,7 @@ import SectionTopHighlight from './SectionTopHighlight';
 // rounded clip matching the phone's silhouette so video content can never
 // visually spill outside the frame.
 
+
 const REELS = [
   { url: 'https://res.cloudinary.com/tzzlzwbj/video/upload/v1786785553/Product_Sample_1.mp4', caption: 'Product promo' },
   { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786950229/SALINAS_1.mp4', caption: 'Social ad' },
@@ -43,6 +43,7 @@ const REELS = [
   { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951124/Product_Sample_2_compressed.mp4', caption: 'Reel 5' },
   { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951316/Product_Sample_4_compressed.mp4', caption: 'Reel 6' },
 ];
+
 
 // Exact inset percentages for where this specific frame image's screen
 // cutout is transparent — measured directly from the PNG's alpha channel.
@@ -165,7 +166,6 @@ export default function Reels() {
 
   return (
     <section id="reels" className="relative min-h-screen w-full px-6 md:px-14 py-24 md:py-32">
-      <SectionTopHighlight />
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -200,6 +200,19 @@ export default function Reels() {
           </motion.div>
         ))}
       </div>
+
+      {/* PARTITION GLOW — purple (left) + orange (right) corner glow at
+          the BOTTOM of this section, marking the transition into Services
+          below it. Same technique as the one at the top of Portfolio,
+          just flipped to the bottom edge here. */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-0 left-0 right-0 h-[300px] md:h-[400px] pointer-events-none overflow-hidden"
+        style={{
+          background:
+            'radial-gradient(ellipse 60% 100% at 0% 100%, rgba(168,85,247,0.35), transparent 70%), radial-gradient(ellipse 60% 100% at 100% 100%, rgba(249,115,22,0.30), transparent 70%)',
+        }}
+      />
     </section>
   );
 }

@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
-import SectionTopHighlight from './SectionTopHighlight';
 
 // LAYOUT: two columns, NOT centered. Services list on the LEFT (left-
 // aligned), "Services" label + "What I do" heading + description on the
@@ -80,23 +79,27 @@ function ServiceRow({ index, title, detail }: { index: number; title: string; de
 export default function Services() {
   return (
     <section className="relative w-full px-6 md:px-14 py-24 md:py-32">
-      <SectionTopHighlight />
-
       <div className="grid grid-cols-1 md:grid-cols-[1fr_320px] gap-10 md:gap-16 max-w-6xl mx-auto items-start">
-        {/* LEFT — services list, left-aligned, not centered */}
-        <div>
+        {/* LEFT on desktop (order-2 there), services list, left-aligned.
+            On MOBILE this is order-2 so it comes AFTER "What I do" —
+            Sheena wants the heading to appear first on mobile, before
+            the list. */}
+        <div className="order-2 md:order-1">
           {SERVICES.map((service, i) => (
             <ServiceRow key={service.title} index={i} title={service.title} detail={service.detail} />
           ))}
           <AnimatedDivider delay={SERVICES.length * 0.06} />
         </div>
 
-        {/* RIGHT — label + heading + description */}
+        {/* RIGHT on desktop (order-2 there) — label + heading +
+            description. On MOBILE this is order-1 so it appears FIRST,
+            before the services list. */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
+          className="order-1 md:order-2"
         >
           <span className="inline-block bg-white/10 text-white/80 text-xs font-medium tracking-wide px-4 py-2 rounded-full mb-6">
             Services

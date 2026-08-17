@@ -37,7 +37,7 @@ export default function Hero() {
           soft dark shadow, so the text stays legible even where it sits
           over lighter parts of the photo (e.g. her light blue blouse). */}
       <div
-        className="absolute top-[46%] md:top-[45%] left-0 right-0 z-10 px-6 md:px-14 flex flex-col md:flex-row md:items-start md:justify-between gap-4 md:gap-6"
+        className="absolute top-[46%] md:top-[45%] left-0 right-10 z-10 px-6 md:px-14 flex flex-col md:flex-row md:items-start md:justify-between gap-4 md:gap-6"
         style={{ filter: 'drop-shadow(0 2px 10px rgba(0,0,0,0.7))' }}
       >
         <motion.div
@@ -60,7 +60,7 @@ export default function Hero() {
             hands-on support with better processes, smart systems,
             automation, and AI.
           </p>
-          <div className="flex flex-wrap gap-2 md:gap-3 mt-4 md:mt-6">
+          <div className="flex flex-wrap gap-2 md:gap-3 mt-6 md:mt-8">
             {/* FEATURED GLOW behind the primary CTA — this is the technique
                 Sheena pointed to in the reference: not an ambient page-wide
                 blob, but a soft-edged ROUNDED RECTANGLE gradient panel
@@ -90,7 +90,7 @@ export default function Hero() {
             </div>
             <button
               onClick={scrollToWork}
-              className="text-white text-sm font-medium px-6 py-3 rounded-full border border-white/30 hover:bg-white/10 hover:scale-[1.03] transition-all"
+              className="text-white text-sm font-medium px-6 py-3 rounded-full border border-white/30 hover:bg-white/10 hover:scale-[1.03] transition-all top-[30%]"
             >
               View my work
             </button>

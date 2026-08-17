@@ -1,3 +1,4 @@
+
 import { motion, type Variants } from 'framer-motion';
 import site1 from '../assets/images/web-project-1.jpg';
 import site2 from '../assets/images/web-project-2.jpg';
@@ -5,7 +6,7 @@ import site3 from '../assets/images/web-project-3.jpg';
 import site4 from '../assets/images/web-project-4.jpg';
 import site5 from '../assets/images/web-project-5.jpg';
 import site6 from '../assets/images/web-project-6.png';
-import SectionTopHighlight from './SectionTopHighlight';
+
 
 // Static screenshots, but the whole card is now a click-through link to the
 // live website (opens in a new tab). Cards are wide "browser window" style
@@ -15,6 +16,7 @@ import SectionTopHighlight from './SectionTopHighlight';
 // details once Sheena provides them — url is REQUIRED for the link to work,
 // leave it as '#' only as a temporary placeholder.
 
+
 const SITES = [
   { image: site1, name: 'The VA Library', description: '', url: 'https://thevalibrary.com/' },
   { image: site2, name: 'Sorsogon Blue Waves', description: '', url: 'https://sbwac.org/' },
@@ -23,6 +25,7 @@ const SITES = [
   { image: site5, name: 'Lisa Website', description: '', url: '#' },
   { image: site6, name: 'SVDC', description: '', url: 'https://tvl29.github.io/svdc_website/' },
 ];
+
 
 const container: Variants = {
   hidden: {},
@@ -39,7 +42,21 @@ const item: Variants = {
 export default function Portfolio() {
   return (
     <section id="work" className="relative min-h-screen w-full px-6 md:px-14 py-24 md:py-32">
-      <SectionTopHighlight />
+      {/* PARTITION GLOW — purple (left) + orange (right) corner glow at
+          the TOP of this section, marking the transition from Results
+          above it. Pulled from a reference Sheena found (Design Rocket) —
+          this is intentionally more visible than the site-wide ambient
+          GalaxyBackground glow, it's a deliberate "here's a new section
+          starting" marker, not just background texture. */}
+      <div
+        aria-hidden="true"
+        className="absolute top-0 left-0 right-0 h-[300px] md:h-[400px] pointer-events-none overflow-hidden"
+        style={{
+          background:
+            'radial-gradient(ellipse 60% 100% at 0% 0%, rgba(168,85,247,0.35), transparent 70%), radial-gradient(ellipse 60% 100% at 100% 0%, rgba(249,115,22,0.30), transparent 70%)',
+        }}
+      />
+
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
