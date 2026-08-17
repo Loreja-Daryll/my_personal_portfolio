@@ -1,45 +1,38 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import SectionTopHighlight from './SectionTopHighlight';
-
-// Stats line below is a PLACEHOLDER — Sheena must confirm real numbers
-// before this ships. Never invent a number.
 
 export default function Footer() {
   return (
-    <footer id="contact" className="relative w-full px-6 md:px-14 py-16">
-      <SectionTopHighlight />
-      {/* No divider line here at all — matching the reference Sheena liked,
-          where sections separate purely through spacing/padding, not a
-          visible border. A literal border-t used to draw a hard horizontal
-          line right here, which is what read as a "line break" on scroll. */}
+    <footer id="contact" className="relative w-full py-16 px-6 flex justify-center items-center overflow-hidden">
+      {/* Background ambient light glow para sa premium modern feel */}
+      <div 
+        className="absolute inset-0 pointer-events-none flex justify-center items-center opacity-30 blur-3xl"
+        aria-hidden="true"
+      >
+        <div 
+          className="w-80 h-32 rounded-full"
+          style={{ background: 'radial-gradient(circle, rgba(168,85,247,0.6) 0%, rgba(236,72,153,0.3) 50%, transparent 100%)' }}
+        />
+      </div>
+
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-100px' }}
+        viewport={{ once: true }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
-        className="pt-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4"
+        className="relative z-10 w-full flex justify-center items-center"
       >
-        <p className="text-sm text-white/60">
-          Have a system that needs building or a site that needs fixing?{' '}
-          <Link
-            to="/contact"
-            className="font-medium underline decoration-transparent hover:decoration-current transition-all"
-            style={{
-              backgroundImage: 'linear-gradient(135deg, #a855f7, #ec4899, #f97316)',
-              WebkitBackgroundClip: 'text',
-              backgroundClip: 'text',
-              color: 'transparent',
-            }}
-          >
-            Let's talk about it
-          </Link>
-        </p>
-
-        <p className="text-xs text-white/40">
-          {/* PLACEHOLDER — confirm real numbers with Sheena */}
-          6 websites built &bull; 7 years of experience
-        </p>
+        <Link
+  to="/contact"
+  /* w-full sa mobile, tapos w-[320px] o w-1/3 sa desktop para medyo mahaba at maayos tingnan */
+  className="w-full max-w-[px] sm:w-1/3 text-center text-white text-sm font-medium px-8 py-3.5 rounded-full hover:opacity-90 hover:scale-[1.03] transition-all border border-white/20 backdrop-blur-md"
+  style={{ 
+    background: 'linear-gradient(135deg, #a855f7, #ec4899, #f97316)',
+    boxShadow: '0 8px 24px rgba(168, 85, 247, 0.35)'
+  }}
+>
+  Book a Call
+</Link>
       </motion.div>
     </footer>
   );

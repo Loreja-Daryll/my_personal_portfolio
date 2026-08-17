@@ -101,7 +101,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
-          className="max-w-sm md:text-right mt-20 md:mt-16"
+          className="max-w-sm md:text-right mt-8 md:mt-16"
         >
           <div className="text-xl md:text-3xl font-medium leading-tight text-white">
             I don't just do the work.

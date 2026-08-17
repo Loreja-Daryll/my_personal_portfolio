@@ -262,7 +262,7 @@ function RatingCard() {
 
 export default function Stats() {
   return (
-    <section className="relative w-full px-6 md:px-14 py-24 md:py-32">
+    <section className="relative w-full px-6 md:px-14 py-20 md:py-25">
       <SectionTopHighlight />
       <motion.div
         initial={{ opacity: 0, y: 20 }}
