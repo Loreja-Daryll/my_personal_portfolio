@@ -36,12 +36,12 @@ import iphoneFrame from '../assets/images/iphone-frame.png';
 
 
 const REELS = [
-  { url: 'https://res.cloudinary.com/tzzlzwbj/video/upload/v1786785553/Product_Sample_1.mp4', caption: 'Product promo' },
-  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786950229/SALINAS_1.mp4', caption: 'Social ad' },
-  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786950322/Reel_compressed.mp4', caption: 'Brand story' },
-  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951049/Product_Sample_3_compressed.mp4', caption: 'Reel 4' },
-  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951124/Product_Sample_2_compressed.mp4', caption: 'Reel 5' },
-  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951316/Product_Sample_4_compressed.mp4', caption: 'Reel 6' },
+  { url: 'https://res.cloudinary.com/tzzlzwbj/video/upload/v1786785553/Product_Sample_1.mp4', caption: '' },
+  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786950229/SALINAS_1.mp4', caption: '' },
+  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786950322/Reel_compressed.mp4', caption: '' },
+  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951049/Product_Sample_3_compressed.mp4', caption: '' },
+  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951124/Product_Sample_2_compressed.mp4', caption: '' },
+  { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951316/Product_Sample_4_compressed.mp4', caption: '' },
 ];
 
 
@@ -165,7 +165,7 @@ export default function Reels() {
   const [activeId, setActiveId] = useState<number | null>(null);
 
   return (
-    <section id="reels" className="relative min-h-screen w-full px-6 md:px-14 py-24 md:py-32">
+    <section id="reels" className="relative min-h-screen w-full px-6 md:px-14 py-20 md:py-15">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}

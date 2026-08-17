@@ -38,7 +38,7 @@ const GRADIENT = 'linear-gradient(180deg, #a855f7, #ec4899, #f97316)';
 
 export default function Experience() {
   return (
-    <section id="experience" className="relative w-full px-6 md:px-14 py-24 md:py-32">
+    <section id="experience" className="relative w-full px-6 md:px-14 py-20 md:py-30">
       <SectionTopHighlight />
       <div className="grid grid-cols-1 lg:grid-cols-[340px_1fr] gap-12 lg:gap-20 max-w-6xl mx-auto">
         <motion.div

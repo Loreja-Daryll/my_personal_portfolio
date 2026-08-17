@@ -78,7 +78,7 @@ function ServiceRow({ index, title, detail }: { index: number; title: string; de
 
 export default function Services() {
   return (
-    <section className="relative w-full px-6 md:px-14 py-24 md:py-32">
+    <section className="relative w-full px-6 md:px-14 py-20 md:py-25">
       <div className="grid grid-cols-1 md:grid-cols-[1fr_320px] gap-10 md:gap-16 max-w-6xl mx-auto items-start">
         {/* LEFT on desktop (order-2 there), services list, left-aligned.
             On MOBILE this is order-2 so it comes AFTER "What I do" —

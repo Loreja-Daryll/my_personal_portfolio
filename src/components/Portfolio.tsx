@@ -7,6 +7,7 @@ import site4 from '../assets/images/web-project-4.jpg';
 import site5 from '../assets/images/web-project-5.jpg';
 import site6 from '../assets/images/web-project-6.png';
 
+import portfolioTopGlow from '../assets/images/portfolio-top-glow.png';
 
 // Static screenshots, but the whole card is now a click-through link to the
 // live website (opens in a new tab). Cards are wide "browser window" style
@@ -41,19 +42,24 @@ const item: Variants = {
 
 export default function Portfolio() {
   return (
-    <section id="work" className="relative min-h-screen w-full px-6 md:px-14 py-24 md:py-32">
-      {/* PARTITION GLOW — purple (left) + orange (right) corner glow at
-          the TOP of this section, marking the transition from Results
-          above it. Pulled from a reference Sheena found (Design Rocket) —
-          this is intentionally more visible than the site-wide ambient
-          GalaxyBackground glow, it's a deliberate "here's a new section
-          starting" marker, not just background texture. */}
+    <section id="work" className="relative min-h-screen w-full px-6 md:px-14 py-20 md:py-1">
+      {/* PARTITION GLOW — Sheena designed and supplied this as a real
+          image asset (src/assets/images/portfolio-top-glow.png) instead
+          of the earlier CSS-drawn boxes. It's stretched full-width across
+          the top of the section and fades out toward the bottom via a
+          mask so it blends into the rest of the section, matching how
+          the earlier CSS version behaved. If she supplies a taller/wider
+          version later, this just needs the same filename swapped. */}
       <div
         aria-hidden="true"
-        className="absolute top-0 left-0 right-0 h-[300px] md:h-[400px] pointer-events-none overflow-hidden"
+        className="absolute top-0 left-0 right-0 h-[280px] md:h-[400px] pointer-events-none overflow-hidden"
         style={{
-          background:
-            'radial-gradient(ellipse 60% 100% at 0% 0%, rgba(168,85,247,0.35), transparent 70%), radial-gradient(ellipse 60% 100% at 100% 0%, rgba(249,115,22,0.30), transparent 70%)',
+          backgroundImage: `url(${portfolioTopGlow})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'top center',
+          backgroundRepeat: 'no-repeat',
+          maskImage: 'linear-gradient(to bottom, black 0%, black 60%, transparent 100%)',
+          WebkitMaskImage: 'linear-gradient(to bottom, black 0%, black 60%, transparent 100%)',
         }}
       />
 
@@ -62,7 +68,7 @@ export default function Portfolio() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-100px' }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
-        className="text-center max-w-3xl mx-auto mb-16"
+        className="relative z-10 text-center max-w-3xl mx-auto mb-16"
       >
         <span className="inline-block bg-white/10 text-white/80 text-xs font-medium tracking-wide px-4 py-2 rounded-full mb-6">
           Portfolio
@@ -77,7 +83,7 @@ export default function Portfolio() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: '-100px' }}
-        className="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-[1320px] mx-auto"
+        className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-10 max-w-[1320px] mx-auto"
       >
         {SITES.map((site, i) => (
           <motion.div key={site.name} variants={item}>
