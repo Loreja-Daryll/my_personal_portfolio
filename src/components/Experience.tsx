@@ -25,7 +25,7 @@ type RoleData = {
 
 const ROLES: RoleData[] = [
   {
-    date: 'Jan 2025 – Present',
+    date: 'Jan 2025 – 2026',
     title: 'AI-Powered Executive Assistant',
     description:
       'Salinas Valley Dental Care, California — bookkeeping, AI content, and AI-driven web development.',
@@ -35,13 +35,13 @@ const ROLES: RoleData[] = [
     title: 'Executive Assistant and Customer Service',
     description: 'Zevorify, United Kingdom',
     bullets: [
-      "Managed the company's Gmail inbox, responding to customer inquiries promptly and maintaining brand tone and style.",
-      'Followed up on outstanding quotes to secure orders, ensuring timely and accurate communication.',
-      'Processed purchase orders with suppliers using Shopify and coordinated with the team to meet order timelines and client expectations.',
-      'Handled customer refund, return, and replacement requests in accordance with company policies, ensuring customer satisfaction and brand reputation.',
-      'Maintained an organized Gmail inbox with proper labels, filters, and archiving for streamlined communication.',
-      'Recorded and tracked common customer inquiries to suggest improvements to FAQs and internal processes.',
-      'Provided general administrative support to support smooth daily operations for the e-commerce team.',
+      "Managed the company's Gmail inbox and customer inquiries.",
+      'Followed up on quotes to secure orders.',
+      'Processed supplier purchase orders through Shopify.',
+      'Handled refunds, returns, and replacements.',
+      'Organized the inbox with labels and filters.',
+      'Tracked inquiries to improve FAQs and processes.',
+      'Provided daily admin support for e-commerce ops.',
       'Created ad creatives using Higgsfield and Canva.',
     ],
   },
