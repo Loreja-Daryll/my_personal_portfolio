@@ -12,6 +12,7 @@ const LINKS = [
   { label: 'ABOUT', href: '/#hero' },
   { label: 'WORK', href: '/#work' },
   { label: 'REELS', href: '/#reels' },
+  { label: 'EDUCATION', href: '/#education' },
   { label: 'CONTACT', href: '/contact' },
 ];
 
@@ -84,27 +85,57 @@ export default function Navbar() {
             NOT a fullscreen takeover. It doesn't reserve any space when
             closed (max-height: 0, overflow hidden), it only expands when
             open, and collapses the rest of the page's layout doesn't shift
-            since this whole block is position: fixed under the header. */}
+            since this whole block is position: fixed under the header.
+            PREMIUM PASS: small gradient dot before each link, subtle
+            gradient dividers between items, links stagger in one at a
+            time as the panel opens, and the CTA is now the same gradient
+            fill used everywhere else on the site (was a plain outline). */}
         <div
           className={`md:hidden overflow-hidden transition-[max-height,opacity] duration-300 ease-out ${
-            menuOpen ? 'max-h-80 opacity-100' : 'max-h-0 opacity-0'
+            menuOpen ? 'max-h-[420px] opacity-100' : 'max-h-0 opacity-0'
           }`}
         >
-          <nav className="flex flex-col px-6 pb-6 pt-2 gap-1">
-            {LINKS.map((link) => (
-              <Link
-                key={link.label}
-                to={link.href}
-                onClick={closeMenu}
-                className="px-4 py-3 text-sm tracking-wide text-white/90 rounded-lg hover:bg-white/10 transition-colors"
-              >
-                {link.label}
-              </Link>
+          <nav className="flex flex-col px-6 pb-6 pt-2">
+            {LINKS.map((link, i) => (
+              <div key={link.label}>
+                {i > 0 && (
+                  <div
+                    className="h-px mx-4"
+                    style={{
+                      background:
+                        'linear-gradient(90deg, transparent, rgba(255,255,255,0.12) 20%, rgba(255,255,255,0.12) 80%, transparent)',
+                    }}
+                  />
+                )}
+                <Link
+                  to={link.href}
+                  onClick={closeMenu}
+                  className="flex items-center gap-3 px-4 py-3 text-sm tracking-wide text-white/90 rounded-lg hover:bg-white/10 transition-all"
+                  style={{
+                    transitionDelay: menuOpen ? `${i * 40}ms` : '0ms',
+                    opacity: menuOpen ? 1 : 0,
+                    transform: menuOpen ? 'translateX(0)' : 'translateX(-8px)',
+                    transitionProperty: 'opacity, transform, background-color',
+                    transitionDuration: '300ms',
+                  }}
+                >
+                  <span
+                    className="w-1.5 h-1.5 rounded-full flex-shrink-0"
+                    style={{ background: 'linear-gradient(135deg, #a855f7, #ec4899, #f97316)' }}
+                  />
+                  {link.label}
+                </Link>
+              </div>
             ))}
             <Link
               to="/contact"
               onClick={closeMenu}
-              className="mt-2 text-center border border-white/30 text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-white/10 transition-all"
+              className="mt-4 text-center text-white text-sm font-medium px-5 py-3 rounded-full hover:opacity-90 hover:scale-[1.02] transition-all shadow-[0_8px_24px_rgba(168,85,247,0.35)]"
+              style={{
+                background: 'linear-gradient(135deg, #a855f7, #ec4899, #f97316)',
+                transitionDelay: menuOpen ? `${LINKS.length * 40}ms` : '0ms',
+                opacity: menuOpen ? 1 : 0,
+              }}
             >
               Let's talk
             </Link>

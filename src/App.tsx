@@ -9,6 +9,7 @@ import Services from './components/Services';
 import Experience from './components/Experience';
 import Footer from './components/Footer';
 import ContactPage from './components/ContactPage';
+import Education from './components/Education';
 import ScrollToHash from './components/ScrollToHash';
 
 function HomePage() {
@@ -21,6 +22,7 @@ function HomePage() {
       {/* Services is optional — remove this line if Sheena decides against it */}
       <Services />
       <Experience />
+      <Education />
       <Footer />
     </>
   );
