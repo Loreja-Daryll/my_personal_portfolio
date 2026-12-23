@@ -1,0 +1,110 @@
+
+
+[1] R. Araki, Y. -F. Hsu and M. Matsuoka, "Early Detection of Campus Network DDoS Attacks using Predictive Models," GLOBECOM 2022 - 2022 IEEE Global Communications Conference, Rio de Janeiro, Brazil, 2022, pp. 3362-3367, doi: 10.1109/GLOBECOM48099.2022.10000974.
+keywords: {Social networking (online);Training data;Machine learning;Telecommunication traffic;Predictive models;Benchmark testing;Denial-of-service attack;IDS;DDoS;Sequential analysis;Machine learning;Campus network;GBDT},
+source: https://ieeexplore.ieee.org/document/10000974
+
+[2] A. F. Samatar, A. Hirsi, A. M. Omar and M. J. Abdiaziz, "Investigating DDoS Attack Mitigation Strategies and Simulation Tools Using GNS3," 2024 FORTEI-International Conference on Electrical Engineering (FORTEI-ICEE), Badung, Indonesia, 2024, pp. 142-147, doi: 10.1109/FORTEI-ICEE64706.2024.10824613.
+keywords: {Accuracy;Prevention and mitigation;Organizations;Machine learning;Network security;Denial-of-service attack;Servers;Computer crime;Faces;Resilience;Cybersecurity;Defense mechanisms;Distributed Denial of Service (DDoS);Graphical Network Simulator-3 (GNS3);Network security},
+source: https://ieeexplore.ieee.org/abstract/document/10824613
+
+[3] V. Asha and S. Kanaga Suba Raja, "Performance Analysis of pfSense in Cyber Defense: An Intelligent Firewall Perspective for the Modern Network Landscape," in IEEE Access, vol. 14, pp. 90455-90486, 2026, doi: 10.1109/ACCESS.2026.3699458. keywords: {Artificial intelligence;Firewalls (computing);Modeling;Security;Timing;Signal detection;Machine learning;Fluid flow;Optimization;Real-time systems;pfSense;intelligent firewalls;cyber threat mitigation;network protection},
+source: https://ieeexplore.ieee.org/document/11546683
+
+
+[4] Defense-through-deception Network Security Model: Securing University Campus Network from DOS/DDOS Attack, Central Luzon State University, Philippines, 2018. Available: https://core.ac.uk/download/624100929.pdf
+
+local but under 2022.
+
+Keywords:
+Cybersecurity framework
+Defense through deception
+Defense-in-depth model
+Network security model
+Threat modeling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Implementasi dan Analisa Snort dan Suricata Sebagai IDS dan IPS Untuk Mencegah Serangan DOS dan DDOS
+
+Santoso, D., Noertjahyana, A., & Andjarwirawan, J. (2022). Implementasi dan Analisa Snort dan Suricata Sebagai IDS dan IPS Untuk Mencegah Serangan DOS dan DDOS. Jurnal Infra, 10(1), 136–141.
+
+https://publication.petra.ac.id/index.php/teknik-informatika/article/view/12033/
+
+
+
+
+Erishia:
+pass used:
+[2] S. Praptodiyono, T. Firmansyah, M. H. Anwar, C. A. Wicaksana, A. S. Pramudyo, and A. Al-Allawee, “Development of hybrid intrusion detection system based on Suricata with pfSense method for high reduction of DDoS attacks on IPv6 networks,” Eastern-European Journal of Enterprise Technologies, vol. 5, no. 9(125), pp. 75–84, 2023. Available: https://journals.uran.ua/eejet/article/view/285275
+
+pass
+[3] N. R. Fitradhi, “Integration of Suricata’s intrusion prevention system (IPS) on NGINX least connection load balancer for DDoS attack mitigation,” Undergraduate thesis, Universitas Pembangunan Nasional “Veteran” Jawa Timur, 2026. Available: https://repository.upnjatim.ac.id/57936/
+
+pass used:
+[4] A. A. Ahmad Fuzi, A. Haji Mat Taib, and H. Hajimia, “Analysis of enterprise network by applying multilayer defense towards DoS attack on a simulated network,” in Proc. Research Exhibition in Mathematics and Computer Sciences (REMACS 6.0), Universiti Teknologi MARA Perlis Branch, 2023, pp. 63–64. Available: https://ir.uitm.edu.my/id/eprint/138343/1/138343.pdf
+
+[5] N. Yusharizal and A. Haji Mat Taib, “DoS attacks detection using Snort in virtualized environment by using GNS3,” in Proc. Research Exhibition in Mathematics and Computer Sciences (REMACS 6.0), Universiti Teknologi MARA Perlis Branch, 2023, pp. 105–106. Available: https://ir.uitm.edu.my/id/eprint/138565/1/138565.pdf
+
+pass
+[6] F. Nisar, B. A. Rehman, S. Shafiq, S. Y. Chan, and R. Safi, “Efficient security and AI defence mechanisms in cyber networks,” Journal of Information Security Research, vol. 16, no. 4, pp. 137–149, Dec. 2025. Available: https://www.dline.info/jisr/fulltext/v16n4/jisrv16n4_1.pdf
+
+[7] K. Thakurathi, “Multi-dimensional quality evaluation of open-source IDS/IPS tools: Zeek, Snort 3, and Suricata,” M.S. thesis, Aalborg University, 2026. Available: https://projekter.aau.dk/projekter/files/840242042/Multi_Dimensional_Quality_Evaluation_of_Open_Source_IDS_IPS_Tools.pdf
+
+pass
+[8] W. A. Prabowo, K. Fauziah, A. S. Nahrowi, M. N. Faiz, and A. W. Muhammad, “Strengthening network security: Evaluation of intrusion detection and prevention systems tools in networking systems,” International Journal of Advanced Computer Science and Applications, vol. 14, no. 9, 2023. Available: https://thesai.org/Downloads/Volume14No9/Paper_34-Strengthening_Network_Security_Evaluation_of_Intrusion_Detection.pdf
+
+
+
+
+
+
+
+[13] Errafik & Islamovic (2025)
+"Ang 13rd study po is about sa Defense-in-Depth security architecture para sa university campus networks. in compare po san ng researchers ang different security frameworks, then nag-design sila ng simulated university network using GNS3, pfSense, VLAN, ACL, and Suricata.
+
+aang findings, na-block nila ang previously successful attacks, including SYN flood DoS, with approximately 4.5 Mb/s reduction in throughput.
+
+Research Gap: Limited lamang ang kanilang simulation environment at attack scenarios. Hindi din nila na-implement ang Zero Trust at SASE architectures.
+
+This is Relevant po sa research namin dahil pareho kaming gumagamit ng Defense-in-Depth approach sa university network. However, instead of evaluating one integrated architecture, ikukumpara po namo ang three different firewall configurations."
+
+
+
+
+[14] Thaqi et al. (2026)
+"The 14th study naman po ay nakafocus sa paggamit ng Machine Learning para ma-predict ang possible DDoS attacks. Gumamit sila ng three algorithms po: SVM, Random Forest, and XGBoost, together with pfSense, Suricata, and threat intelligence tools.
+
+their findings, nakakuha sila ng approximately 99.99% accuracy using XGBoost, with less than 50 milliseconds inference latency.
+
+Research Gap: Nakadepende po ang study nira sa existing datasets na maaaring magkaroon ng bias sa known attack patterns. Supervised learning lamang ang kanilang insuri, at dire pa fully implemented ang automated firewall enforcement.
+
+Relevant po yadi sa research namo dahil gumagamit din sila ng pfSense and Suricata for DDoS detection. However, machine learning prediction ang focus nila, while our research focuses on comparing firewall configurations against different DDoS attacks."
+
+
+
+
+
+[15] Qin et al. (2025)
+"Ang 15th study po ay nakatuon sa pagprotekta ng Industrial Control System networks against DDoS attacks using Software-Defined Networking. Pinagsama nila ang Automated Traffic Control, Moving Target Defense, network redundancy, and deception mechanisms.
+
+Gumamit sila ng Mininet, Ryu Controller, Python, and Scapy to simulate and evaluate different DDoS attack scenarios.
+
+Sa results nira, napababa nila ang CPU load at napanatili ang RTT between 2.83 to 3.74 milliseconds, with 0% packet drop rate for legitimate traffic under their tested conditions.
+
+Research Gap: Simulation-based lamang ang kanilang evaluation at kailangan pa ng real-world validation. Kailangan din nilang masuri ang scalability ng framework sa mas malalaki at mas complex na networks.
+
+Relevant po ito sa research namin dahil pareho naming sinusuri ang DDoS protection and network performance. However, industrial networks ang focus nila, while our research focuses on a simulated SorSU campus network using firewall-based defense configurations."
