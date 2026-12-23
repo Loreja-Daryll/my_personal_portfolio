@@ -42,6 +42,11 @@ const REELS = [
   { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951049/Product_Sample_3_compressed.mp4', caption: 'Reel 4' },
   { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951124/Product_Sample_2_compressed.mp4', caption: 'Reel 5' },
   { url: 'https://res.cloudinary.com/k7rpe9v8/video/upload/v1786951316/Product_Sample_4_compressed.mp4', caption: 'Reel 6' },
+  { url: 'https://res.cloudinary.com/gxwjzlvp/video/upload/v1797997358/AI_AVATAR_REELS1.mov', caption: 'AI avatar 1' },
+  { url: 'https://res.cloudinary.com/gxwjzlvp/video/upload/v1797997262/AI_AVATAR_REELS.mov', caption: 'AI avatar 2' },
+  { url: 'https://res.cloudinary.com/gxwjzlvp/video/upload/v1798012388/pax-silica-draft-v1-compressed.mp4', caption: 'Pax Silica' },
+  { url: 'https://res.cloudinary.com/gxwjzlvp/video/upload/v1798012778/Aetas_Price-of-Progress_v3-compressed.mp4', caption: 'Aetas: Price of Progress' },
+  { url: 'https://res.cloudinary.com/gxwjzlvp/video/upload/v1798012865/The_One_Who_Needs_Saving-compressed.mp4', caption: 'The One Who Needs Saving' },
 ];
 
 
