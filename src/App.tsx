@@ -1,63 +1,61 @@
-import { Routes, Route } from 'react-router-dom';
-import GalaxyBackground from './components/GalaxyBackground';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import Stats from './components/Stats';
-import Portfolio from './components/Portfolio';
-import Reels from './components/Reels';
-import Services from './components/Services';
+import { Navigate, Route, Routes } from 'react-router-dom';
+import About from './components/About';
+import Backdrop from './components/Backdrop';
+import Booking from './components/Booking';
 import Experience from './components/Experience';
+import Faq from './components/Faq';
 import Footer from './components/Footer';
-import ContactPage from './components/ContactPage';
-import Education from './components/Education';
+import Hero from './components/Hero';
+import Navbar from './components/Navbar';
+import Quote from './components/Quote';
+import Results from './components/Results';
 import ScrollToHash from './components/ScrollToHash';
+import Services from './components/Services';
+import ToolsStrip from './components/ToolsStrip';
+import { VideoPlayerProvider } from './components/VideoPlayer';
+import VideoIntro from './components/VideoIntro';
+import Work from './components/Work';
+import Workflow from './components/Workflow';
+import { QUOTE_APPROVED } from './data/content';
+import { moveSpotlight } from './hooks/spotlight';
 
 function HomePage() {
   return (
+    <VideoPlayerProvider>
+      <div className="page" onPointerMove={moveSpotlight}>
+        <Backdrop />
+        <Navbar />
+        <main>
+          <Hero />
+          <ToolsStrip />
+          <VideoIntro />
+          <Services />
+          <Results />
+          <Work />
+          <Experience />
+          <Workflow />
+          {/* While waiting for approval, the quote shows on localhost only. */}
+          {(QUOTE_APPROVED || import.meta.env.DEV) && <Quote />}
+          <About />
+          <Faq />
+          <Booking />
+        </main>
+        <Footer />
+      </div>
+    </VideoPlayerProvider>
+  );
+}
+
+export default function App() {
+  return (
     <>
-      <Hero />
-      <Stats />
-      <Portfolio />
-      <Reels />
-      {/* Services is optional — remove this line if Sheena decides against it */}
-      <Services />
-      <Experience />
-      <Education />
-      <Footer />
+      <ScrollToHash />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        {/* The old contact page is now the booking section. */}
+        <Route path="/contact" element={<Navigate to="/#book" replace />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
     </>
   );
 }
-
-function App() {
-  return (
-    <div className="relative min-h-screen w-full text-white">
-      {/*
-        GalaxyBackground renders ONCE here and only here, outside the
-        Routes, so it's shared by both the home page and the new Contact
-        page and never resets between them. It is position:fixed with a
-        negative z-index, so it never scrolls and never resets.
-        DO NOT add any background color, gradient, or a second copy of this
-        component inside any page/section — every page below must stay
-        fully transparent so this one continuous layer shows through
-        everywhere without seams.
-      */}
-      <GalaxyBackground />
-
-      <Navbar />
-
-      {/* Handles scrolling to a section (e.g. #work) after navigating back
-          to the home page from a different route like /contact — React
-          Router doesn't do this automatically. */}
-      <ScrollToHash />
-
-      <main className="relative z-0">
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/contact" element={<ContactPage />} />
-        </Routes>
-      </main>
-    </div>
-  );
-}
-
-export default App;
