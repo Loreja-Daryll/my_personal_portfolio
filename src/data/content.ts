@@ -13,7 +13,6 @@ import siteVaLibrary from '../assets/images/site-va-library.webp';
 import video3Things from '../assets/images/video-3-things.webp';
 import videoAiHoldingBack from '../assets/images/video-ai-holding-back.webp';
 import videoAvatar2 from '../assets/images/video-avatar-2.webp';
-import videoAvatar from '../assets/images/video-avatar.webp';
 import videoDentalTips from '../assets/images/video-dental-tips.webp';
 import videoFitness from '../assets/images/video-fitness.webp';
 import videoInsurance from '../assets/images/video-insurance.webp';
@@ -88,8 +87,8 @@ export const SITES = [
   { image: siteSorsogon, name: 'Sorsogon Blue Waves', text: 'Website for a community aquatics program raising young swimmers.', url: 'https://sbwac.org/' },
   { image: siteSvdc, name: 'Salinas Valley Dental Care', text: 'New-office website for a family dental practice in California.', url: 'https://tvl29.github.io/svdc_website/' },
   { image: siteNcare, name: 'N Care', text: 'Website for a hands-on pain and recovery practice.', url: 'https://tvl29.github.io/n_care/' },
-  { image: siteGarage, name: 'Garther Garage', text: 'Website for an auto repair shop with bookable bays.', url: '' },
-  { image: siteLisa, name: 'Lisa Stefano', text: 'Website for a relationship and wellness coach.', url: '' },
+  { image: siteGarage, name: 'Gather Garage', text: 'Website for an auto repair shop with bookable bays.', url: 'https://loreja-daryll.github.io/gather_garage/' },
+  { image: siteLisa, name: 'Lisa Stefano', text: 'Website for a relationship and wellness coach.', url: 'https://loreja-daryll.github.io/lisa/' },
 ];
 
 export const EMAILS = [
@@ -114,10 +113,9 @@ export const VIDEOS: VideoCard[] = [
   { title: 'New space sneak peek', text: DENTAL, image: videoNewSpace, driveId: '1WMR9HBjtRVcYAIL4KS1AZ_CTe6AK1Awf' },
   { title: 'Fitness product promo', text: 'Product video', image: videoFitness, src: 'https://res.cloudinary.com/tzzlzwbj/video/upload/v1786785553/Product_Sample_1.mp4' },
   { title: 'Social product ad', text: 'Product video', image: videoSocialAd, src: `${CLOUD_A}/v1786951049/Product_Sample_3_compressed.mp4` },
-  { title: 'AI avatar reel', text: 'AI-generated video', image: videoAvatar, src: `${CLOUD_A}/v1786950322/Reel_compressed.mp4` },
   { title: 'The One Who Needs Saving', text: 'AI-generated video', image: videoSaving, src: `${CLOUD_B}/v1798012865/The_One_Who_Needs_Saving-compressed.mp4` },
   { title: 'What If AI Is Holding You Back', text: 'AI-generated video', image: videoAiHoldingBack, src: `${CLOUD_B}/v1797997358/AI_AVATAR_REELS1.mp4` },
-  { title: 'AI avatar reel 2', text: 'AI-generated video', image: videoAvatar2, src: `${CLOUD_B}/v1797997262/AI_AVATAR_REELS.mp4` },
+  { title: 'AI avatar video', text: 'AI-generated video', image: videoAvatar2, src: `${CLOUD_B}/v1797997262/AI_AVATAR_REELS.mp4` },
   { title: 'Pax Silica', text: 'AI-generated video', image: videoPaxSilica, src: `${CLOUD_B}/v1798012388/pax-silica-draft-v1-compressed.mp4` },
   { title: 'Aetas: Price of Progress', text: 'AI-generated video', image: videoPriceOfProgress, src: `${CLOUD_B}/v1798012778/Aetas_Price-of-Progress_v3-compressed.mp4` },
   { title: 'Product ad 2', text: 'Product video', image: videoOfficeAd, src: `${CLOUD_A}/v1786951124/Product_Sample_2_compressed.mp4` },

@@ -8,6 +8,16 @@ const PlayerContext = createContext<Player>({ playing: null, play: () => {} });
 // eslint-disable-next-line react/only-export-components
 export const usePlayer = () => use(PlayerContext);
 
+// Google Drive's embedded player draws videos cut off on phones,
+// so on a phone a Drive video opens in Google Drive. Laptops always play it on the page. Videos with `src` always play on the page.
+// eslint-disable-next-line react/only-export-components
+export function openedInDrive(video: Video) {
+  const phone = window.matchMedia('(pointer: coarse) and (max-width: 950px)').matches;
+  if ('src' in video || !phone) return false;
+  window.open(`https://drive.google.com/file/d/${video.driveId}/view`, '_blank', 'noopener');
+  return true;
+}
+
 /** The video itself, with nothing around it. Fills the box it is placed in. */
 export function VideoFrame({ video }: { video: Video }) {
   if ('src' in video) {
@@ -44,10 +54,13 @@ export function VideoPlayerProvider({ children }: { children: ReactNode }) {
     if (playing) dialog.current?.showModal();
   }, [playing]);
 
+  const play = (video: Video) => {
+    if (!openedInDrive(video)) setPlaying(video);
+  };
   const close = () => dialog.current?.close();
 
   return (
-    <PlayerContext value={{ playing, play: setPlaying }}>
+    <PlayerContext value={{ playing, play }}>
       {children}
       {/* Closing removes the video, which also stops the sound. */}
       <dialog

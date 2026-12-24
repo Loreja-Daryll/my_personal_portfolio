@@ -73,7 +73,7 @@ export default function Work() {
         <div className="tabs" role="group" aria-label="Type of work">
           {TABS.map((name) => (
             <button key={name} type="button" aria-pressed={tab === name} onClick={() => setTab(name)}>
-              {name}
+              {name === 'Email and automation' ? <>Email<span className="tab-more"> and automation</span></> : name}
             </button>
           ))}
         </div>

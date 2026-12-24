@@ -5,13 +5,17 @@ import phone from '../assets/images/iphone-frame.webp';
 import { INTRO_VIDEO } from '../data/content';
 import { reveal } from '../hooks/reveal';
 import PlayIcon from './PlayIcon';
-import { usePlayer, VideoFrame } from './VideoPlayer';
+import { openedInDrive, usePlayer, VideoFrame } from './VideoPlayer';
 
 export default function VideoIntro() {
   const [started, setStarted] = useState(false);
   const { playing } = usePlayer();
   // The intro stops when another video opens, so two never play at once.
   if (started && playing) setStarted(false);
+
+  const start = () => {
+    if (!openedInDrive(INTRO_VIDEO)) setStarted(true);
+  };
 
   return (
     <section id="intro" className="intro">
@@ -24,7 +28,7 @@ export default function VideoIntro() {
               <button
                 type="button"
                 aria-label="Watch Sheena's video intro, 1 minute 33 seconds"
-                onClick={() => setStarted(true)}
+                onClick={start}
               >
                 <img src={cover} alt="" width={555} height={989} loading="lazy" />
                 <PlayIcon size={60} />
@@ -42,7 +46,7 @@ export default function VideoIntro() {
           This intro uses an AI version of me, but the story is mine. It's also a sample of my work:
           you're seeing the kind of video I can make for you.
         </p>
-        <button type="button" className="button button-outline" onClick={() => setStarted(true)}>
+        <button type="button" className="button button-outline" onClick={start}>
           <Play size={16} fill="currentColor" strokeWidth={0} aria-hidden="true" /> Watch the intro (1:33)
         </button>
       </div>
