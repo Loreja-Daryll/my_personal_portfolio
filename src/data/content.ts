@@ -26,7 +26,7 @@ import videoSaving from '../assets/images/video-saving.webp';
 import videoSocialAd from '../assets/images/video-social-ad.webp';
 
 /** Change to true once Matthew Daley approves his quote and name. */
-export const QUOTE_APPROVED: boolean = false;
+export const QUOTE_APPROVED: boolean = true;
 
 export const CALENDLY_URL = 'https://calendly.com/laguertasheena-work/30min';
 
