@@ -141,7 +141,7 @@ export const JOB_GROUPS: { name: string; summary: string; startsOpen: boolean; j
       {
         initials: 'ET',
         color: 'var(--purple)',
-        dates: 'Sep 2026 – Present',
+        dates: 'Sep 2026 – 2027',
         role: 'Virtual Assistant, Clinic Operations and Marketing',
         company: 'Eastern Therapies, Bondi Junction, Australia',
         points: [
